@@ -3,6 +3,7 @@
 div.office-hour-block {
   align-self: flex-start;
   display: flex;
+  flex-wrap: wrap;
   gap: var(--spacing-xs);
 }
 

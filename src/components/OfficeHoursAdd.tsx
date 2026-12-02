@@ -76,7 +76,7 @@ export function OfficeHoursAdd({
                   handleDeleteOfficeHourBlock(attendee.id, officeHourBlock.id);
                 }}
               >
-                ❌ Delete
+                ❌ Delete Hour Block
               </button>
             </div>
           );
